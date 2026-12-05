@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <addon id="script.skinvariables"
-version="2.2.2"
+version="2.2.2.1"
 name="Skin Variables"
 provider-name="jurialmunkey">
 <requires>
@@ -26,6 +26,10 @@ provider-name="jurialmunkey">
   <disclaimer lang="fr_FR">Pour les skinners</disclaimer>
   <disclaimer lang="sv_SE">För de som bygger skal</disclaimer>
   <license>GPL-3.0-or-later</license>
+  <news>v2.2.2.1
+- Answer True and False conditions without asking Kodi. Each Kodi check waits for the GUI to draw a frame, so skin menu builds with many always-true rules ran up to a minute; they now take seconds.
+- Publish this version from the Primez add-on repository.
+  </news>
   <assets>
     <icon>icon.png</icon>
     <fanart>fanart.jpg</fanart>

@@ -5,6 +5,13 @@ import xbmc
 def check_condition(condition):
     if not condition:
         return True  # No condition set so we treat as True
+    # Answer constants here: xbmc.getCondVisibility waits for the GUI render lock,
+    # and generator rules evaluate their conditions once per widget
+    constant = condition.strip().lower()
+    if constant == 'true':
+        return True
+    if constant == 'false':
+        return False
     if '||' in condition:
         return check_or_conditions(condition.split('||'))
     if '==' in condition:
